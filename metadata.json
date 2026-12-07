@@ -1,0 +1,6 @@
+{
+  "name": "BilgeBaykuş — Dünya Dilleri ve Zeka Akademisi",
+  "description": "Mor baykuş rehberliğinde dünyadaki tüm dilleri seviye seviye öğrenin, süreli veya süresiz testler çözün, dile özel zeka oyunları oynayın, günlük seri ve rozetler kazanın.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
